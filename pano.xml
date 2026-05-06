@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node2" appversion="5.2.3" apprev="15990">
+  <panorama hideabout="1" id="node2">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/CongTruong/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-0.57" target="" pan="1.17" description="Sân Trường" url="{node11}" id="Sân Trường" title="Sân Trường" skinid="hotspot"/>
+      <hotspot tilt="0.86" target="" pan="23.79" description="" url="{node23}" id="Cơ Sở 3" title="Cơ Sở 3" skinid="hotspot_left"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node1">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/CanTin/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="2017:09:21 22:52:44" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-5.39" target="" pan="-176.48" description="Sân Sau" url="{node21}" id="Sân Sau" title="Sân Sau" skinid="ht_node"/>
+      <hotspot tilt="1.64" target="" pan="111.1" description="Nhà Bếp" url="{node9}" id="Nhà Bếp" title="Nhà Bếp" skinid="ht_node"/>
+      <hotspot tilt="-1.15" target="" pan="123.24" description="Căn Teen" url="{node16}" id="Căn Teen" title="Căn Teen" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node3">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/HanhLang/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-2.03" target="" pan="-178.29" description="Sân Trường" url="{node11}" id="Sân Trường" title="Sân Trường" skinid="hotspot"/>
+      <hotspot tilt="0.82" target="" pan="30.36" description="Phòng Quản Nhiệm" url="{node19}" id="Phòng Quản Nhiệm" title="Phòng Quản Nhiệm" skinid="hotspot"/>
+      <hotspot tilt="-0.33" target="" pan="-6.45" description="Sân Sau" url="{node21}" id="Sân Sau" title="Sân Sau" skinid="hotspot"/>
+      <hotspot tilt="-0.77" target="" pan="161.25" description="Thư Viện" url="{node12}" id="Thư Viện" title="Thư Viện" skinid="hotspot"/>
+      <hotspot tilt="-1.89" target="" pan="-92.8" description="Cầu Thang Sau" url="{node13}" id="Cầu Thang Sau" title="Cầu Thang Sau" skinid="hotspot"/>
+      <hotspot tilt="-2.46" target="" pan="57" description="Khu Lớp Học" url="{node4}" id="Khu Lớp Học" title="Khu Lớp Học" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node4">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/HanhLang1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="2017:09:21 22:55:31" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-29.36" target="" pan="115.04" description="Hành Lang 2 Bên" url="{node3}" id="Point01" title="Hành Lang 2 Bên" skinid="Hành Lang 2 Bên"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node5">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/HanhLang3/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-13.46" target="" pan="-57.99" description="Lớp Học" url="{node8}" id="Lớp Học" title="Lớp Học" skinid="hotspot"/>
+      <hotspot tilt="-28.68" target="" pan="33.76" description="Hành Lang" url="{node7}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+      <hotspot tilt="-1.8" target="" pan="5.48" description="Phòng Tin Học" url="{node20}" id="Phòng Tin Học" title="Phòng Tin Học" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node6">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/KhuNoiTru/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-2.25" target="" pan="-5.67" description="Sân Sau" url="{node21}" id="Sân Sau" title="Sân Sau" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node7">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/Lau1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="3.47" target="" pan="160.08" description="Cầu Thang Lầu 2" url="{node5}" id="Cầu Thang Lầu 2" title="Cầu Thang Lầu 2" skinid="hotspot"/>
+      <hotspot tilt="-29.86" target="" pan="140.61" description="Cầu Thang Sảnh" url="{node13}" id="Point01" title="Cầu Thang Sảnh" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node8">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/LopHoc/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-10.49" target="" pan="-128.48" description="Hành Lang Tầng 2" url="{node5}" id="Hành Lang Tầng 2" title="Hành Lang Tầng 2" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node9">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/NhaAn/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-3.07" target="" pan="-154.07" description="Khu Nhà Ăn" url="{node1}" id="Khu Nhà Ăn" title="Khu Nhà Ăn" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node11">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/SanTruong2/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="0.2" target="" pan="-84.09" description="Cổng Trường" url="{node2}" id="Cổng Trường" title="Cổng Trường" skinid="hotspot"/>
+      <hotspot tilt="-1.96" target="" pan="72.04" description="Văn Phòng" url="{node14}" id="Văn Phòng" title="Văn Phòng" skinid="hotspot"/>
+      <hotspot tilt="-2.15" target="" pan="112.35" description="Hành Lang" url="{node3}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+      <hotspot tilt="-2.81" target="" pan="175.43" description="Thư Viện" url="{node12}" id="Thư Viện" title="Thư Viện" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node12">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/ThuVien/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-2.3" target="" pan="150.11" description="Hành Lang" url="{node3}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node13">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/TrungChuyen/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-0.05" target="" pan="0.43" description="Cầu Thang Tầng 1" url="{node7}" id="Cầu Thang Tầng 1" title="Cầu Thang Tầng 1" skinid="hotspot"/>
+      <hotspot tilt="-16.22" target="" pan="-79.53" description="Văn Phòng" url="{node14}" id="Văn Phòng" title="Văn Phòng" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node14">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/VanPhong/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TRUNG" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-11.14" target="" pan="-91.25" description="Sân Trường" url="{node11}" id="Sân Trường" title="Sân Trường" skinid="hotspot"/>
+      <hotspot tilt="-4.81" target="" pan="88.35" description="Cầu Thang Sau" url="{node13}" id="Cầu Thang Sau" title="Cầu Thang Sau" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node15">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/CauThangSau_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-34" target="" pan="-155.01" description="Sân Sau" url="{node21}" id="Sân Sau" title="Sân Sau" skinid="hotspot"/>
+      <hotspot tilt="-0.59" target="" pan="3.63" description="Phòng Tin Học" url="{node20}" id="Phòng Tin Học" title="Phòng Tin Học" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node16">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/KhuVucCanTin 2_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-9.39" target="" pan="27.48" description="Sân Sau" url="{node21}" id="Sân Sau" title="Sân Sau" skinid="hotspot"/>
+      <hotspot tilt="-5.96" target="" pan="133.55" description="Khu Nhà Ăn" url="{node1}" id="Point01" title="Khu Nhà Ăn" skinid="hotspot"/>
+      <hotspot tilt="-4.12" target="" pan="160.41" description="Nhà Bếp" url="{node9}" id="Nhà Bếp" title="Nhà Bếp" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node17">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/NhaVeSinhNam_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-7.55" target="" pan="149.14" description="Sân Sau" url="{node21}" id="Sân Sau" title="Sân Sau" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node18">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/NhaVeSinhNu_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-12.29" target="" pan="-140.18" description="Sân Sau" url="{node21}" id="Sân Sau" title="Sân Sau" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node19">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/PhongQuanNhiem_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="-1" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-4.66" target="" pan="22.01" description="Hành Lang" url="{node3}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node20">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/PhongTinHoc_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-7.06" target="" pan="-23.58" description="Hành Lang" url="{node15}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node21">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/SanSau_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-0.52" target="" pan="44.78" description="Nhà Vệ Sinh Nam" url="{node17}" id="Nhà Vệ Sinh Nam" title="Nhà Vệ Sinh Nam" skinid="hotspot"/>
+      <hotspot tilt="-1.3" target="" pan="127.38" description="Nhà Vệ Sinh Nữ" url="{node18}" id="Nhà Vệ Sinh Nữ" title="Nhà Vệ Sinh Nữ" skinid="hotspot"/>
+      <hotspot tilt="7.75" target="" pan="154.96" description="Cầu Thang Sau" url="{node15}" id="Cầu Thang Sau" title="Cầu Thang Sau" skinid="hotspot"/>
+      <hotspot tilt="1.46" target="" pan="-165.89" description="Khu Nội Trú" url="{node6}" id="Khu Nội Trú" title="Khu Nội Trú" skinid="hotspot"/>
+      <hotspot tilt="-2.08" target="" pan="-81.66" description="Khu Ăn Uống" url="{node1}" id="Khu Ăn Uống" title="Khu Ăn Uống" skinid="hotspot"/>
+      <hotspot tilt="-0.97" target="" pan="-16.23" description="Căn Teen" url="{node16}" id="Căn Teen" title="Căn Teen" skinid="hotspot"/>
+      <hotspot tilt="-1.15" target="" pan="-30.5" description="Nhà Bếp" url="{node9}" id="Nhà Bếp" title="Nhà Bếp" skinid="hotspot"/>
+      <hotspot tilt="1.99" target="" pan="23.44" description="Hành Lang" url="{node3}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node22">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/CauThangCS3_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="-11.7973" projection="4" pan="61.6281" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 12:19 PM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="9.27" target="" pan="44.76" description="Hành Lang" url="{node24}" id="Hành Lang" title="Hành Lang" skinid="hotspot_right"/>
+      <hotspot tilt="11.39" target="" pan="61.99" description="Nhà Bếp" url="{node27}" id="Nhà Bếp" title="Nhà Bếp" skinid="hotspot_left"/>
+      <hotspot tilt="-29.28" target="" pan="78.46" description="Sân Trường" url="{node25}" id="Sân Trường" title="Sân Trường" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node23">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/CongTruongCs3_40pt/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="11.029" projection="4" pan="7.02821" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 9:49 AM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="1.92" target="" pan="2.25" description="Sân Trường" url="{node25}" id="Sân Trường" title="Sân Trường" skinid="hotspot"/>
+      <hotspot tilt="2.34" target="" pan="29.08" description="" url="{node2}" id="Cơ Sở 2" title="Cơ Sở 2" skinid="hotspot_left"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node24">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/HanhLangCs3_60pt/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="-0.60988" projection="4" pan="-177.169" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 11:30 AM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-3.45" target="" pan="147.23" description="Lớp Học" url="{node26}" id="Lớp Học" title="Lớp Học" skinid="hotspot_right"/>
+      <hotspot tilt="-1.23" target="" pan="170.74" description="Nhà Vệ Sinh" url="{node28}" id="Nhà Vệ Sinh" title="Nhà Vệ Sinh" skinid="hotspot_right"/>
+      <hotspot tilt="-1.65" target="" pan="-173.54" description="Cầu Thang" url="{node22}" id="Cầu Thang" title="Cầu Thang" skinid="hotspot_left"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node25">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/HoiTruongCS3_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="-9.1158" projection="4" pan="141.448" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 10:41 AM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-4.72" target="" pan="137.26" description="Văn Phòng" url="{node29}" id="Văn Phòng" title="Văn Phòng" skinid="hotspot_right"/>
+      <hotspot tilt="0.01" target="" pan="178.17" description="Cầu Thang" url="{node22}" id="Cầu Thang" title="Cầu Thang" skinid="hotspot_left"/>
+      <hotspot tilt="-1.34" target="" pan="-3.52" description="Cổng Trường" url="{node23}" id="Cổng Trường" title="Cổng Trường" skinid="hotspot_exit"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node26">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/LopHocCS3_50PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="-10.2662" projection="4" pan="-7.98861" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 10:02 AM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-5.12" target="" pan="156.08" description="Hành Lang" url="{node24}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node27">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/NhaBepCS3_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="-2.75136" projection="4" pan="37.9356" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 12:00 PM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-1.12" target="" pan="-169.36" description="Cầu Thang" url="{node22}" id="Cầu Thang" title="Cầu Thang" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node28">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/NhaVeSinhCS3_60PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="-16.8922" projection="4" pan="36.1937" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 11:17 AM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-4.79" target="" pan="166.2" description="Hành Lang" url="{node24}" id="Hành Lang" title="Hành Lang" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node29">
+    <input levelbiashidpi="0.400" leveltileurl="tiles/PhongHopCs3_40PT/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1607" levelbias="0.400" levelingpitch="0" width="1607" overlap="1" levelingroll="0" leveltilesize="510">
+      <level height="1607" preload="0" width="1607" predecode="0"/>
+      <level height="803" preload="0" width="803" predecode="0"/>
+      <level height="401" preload="1" width="401" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start tilt="-1.20779" projection="4" pan="-169.711" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" pan="0" fov="5"/>
+      <max tilt="90" pan="360" fovstereographic="270" scaletofit="1" fov="120" fovfisheye="360"/>
+    </view>
+    <userdata author="" source="" comment="" tags="TANG DO SANG 40PT" copyright="" info="" datetime="8/11/2018 12:09 PM" latitude="" description="" longitude="" customnodeid="" title=""/>
+    <hotspots height="20" width="180" wordwrap="1">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" height="20" borderradius="1" enabled="1" background="1" width="180" wordwrap="1" textcolor="0x000000" backgroundalpha="1" bordercolor="0x000000" borderalpha="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" backgroundalpha="0.2509803921568627" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot tilt="-2.41" target="" pan="17.41" description="Sân Trường" url="{node25}" id="Sân Trường" title="Sân Trường" skinid="hotspot"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" zoomspeed="2" zoomfov="20" blendtime="1" type="cut" enabled="1" zoomin="2" zoomout="0" zoomoutpause="1" blendcolor="0x000000"/>
+    <control lockedkeyboard="0" lockedmouse="0" lockedwheel="0" rubberband="0" lockedkeyboardzoom="0" invertwheel="0" hideabout="1" dblclickfullscreen="0" contextfullscreen="0" invertcontrol="1" speedwheel="1" sensitivity="8" simulatemass="1" contextprojections="0"/>
+  </panorama>
+</tour>
